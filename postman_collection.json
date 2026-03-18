@@ -1,0 +1,21 @@
+{
+  "info": {
+    "name": "HealthTrack API"
+  },
+  "item": [
+    {
+      "name": "Get Patients",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8000/patients"
+      }
+    },
+    {
+      "name": "Create Patient",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8000/patients"
+      }
+    }
+  ]
+}
